@@ -1,0 +1,238 @@
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+
+/* Restyle the existing controls without replacing their library handlers. */
+.gui_extension-button-container_b4rCs {
+    background: #4c97ff !important;
+    border-color: #3373cc !important;
+}
+.gui_extension-button_2T7PA {
+    width: 100%; height: 100%; justify-content: center;
+    gap: 4px; color: white !important;
+}
+.gui_extension-button_2T7PA::before {
+    content: ""; width: 26px; height: 26px; flex-shrink: 0;
+    background: white;
+    mask: url("c07381cca05b39b2cfb9eeb0a0aa7647.svg") center / contain no-repeat;
+    -webkit-mask: url("c07381cca05b39b2cfb9eeb0a0aa7647.svg") center / contain no-repeat;
+}
+.gui_extension-button_2T7PA > img { display: none; }
+.gui_extension-button_2T7PA > div { margin: 0 !important; }
+.gui_extension-button_2T7PA:hover { transform: none; background: #4280d7; }
+
+.icon-button_container_278u5:has(> img[src$="4d2c702c819335822c772019b1e6a468.svg"]),
+.icon-button_container_278u5:has(> img[src$="01b02d5625a95285eab109cd377391e7.svg"]) {
+    --add-icon: url("4d2c702c819335822c772019b1e6a468.svg");
+    width: 48px; height: 48px; min-width: 48px;
+    border-radius: 50%; background: #4c97ff;
+    border: 2px solid #3373cc; box-shadow: 0 2px 5px #0002;
+    justify-content: center; color: white;
+}
+.icon-button_container_278u5:has(> img[src$="01b02d5625a95285eab109cd377391e7.svg"]) {
+    --add-icon: url("01b02d5625a95285eab109cd377391e7.svg");
+}
+.icon-button_container_278u5:has(> img[src$="4d2c702c819335822c772019b1e6a468.svg"])::before,
+.icon-button_container_278u5:has(> img[src$="01b02d5625a95285eab109cd377391e7.svg"])::before {
+    content: ""; display: block; width: 29px; height: 29px;
+    background: white;
+    mask: var(--add-icon) center / contain no-repeat;
+    -webkit-mask: var(--add-icon) center / contain no-repeat;
+}
+.icon-button_container_278u5:has(> img[src$="4d2c702c819335822c772019b1e6a468.svg"]) > *,
+.icon-button_container_278u5:has(> img[src$="01b02d5625a95285eab109cd377391e7.svg"]) > * { display: none; }
+.icon-button_container_278u5:has(> img[src$="4d2c702c819335822c772019b1e6a468.svg"]):hover,
+.icon-button_container_278u5:has(> img[src$="01b02d5625a95285eab109cd377391e7.svg"]):hover {
+    background: #4280d7; box-shadow: 0 0 0 4px #4c97ff33; transform: scale(1.05);
+}
+.stage-selector_add-button_1sKuU { left: 50%; margin-left: -24px; }
+.icon-button_container_278u5:focus-visible { outline: 3px solid #ffbf00; outline-offset: 3px; }
+
+/* Upload an image as a new sprite without replacing the existing library picker. */
+.delta-upload-sprite {
+    position: absolute;
+    right: 5.5rem;
+    bottom: .75rem;
+    z-index: 20;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #3373cc;
+    border-radius: 50%;
+    background: #4c97ff;
+    color: #fff;
+    box-shadow: 0 2px 5px #0003;
+    font: 700 25px/1 Arial, sans-serif;
+    cursor: pointer;
+    transition: transform .15s, background .15s;
+}
+.delta-upload-sprite:hover { background: #4280d7; transform: scale(1.05); }
+.delta-upload-sprite:focus-visible { outline: 3px solid #ffbf00; outline-offset: 3px; }
+
+.delta-upload-sound-choice {
+    position: absolute;
+    display: none;
+    left: -10px;
+    bottom: 154px;
+    width: 160px;
+    min-height: 44px;
+    padding: 10px 12px;
+    color: white;
+    background: #4c97ff;
+    border: 1px solid #3373cc;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px #0002;
+    font: 600 12px "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-align: left;
+    cursor: pointer;
+}
+.sound-dropup.is-open > .delta-upload-sound-choice { display: block; }
+.delta-upload-sound-choice:hover { background: #3373cc; }
+
+/* A single sound button with the existing library and recorder actions above it. */
+.selector_new-buttons_2qHDd.sound-dropup {
+    position: relative;
+    align-self: center;
+    width: 48px;
+    height: 48px;
+    min-height: 48px;
+    flex-shrink: 0;
+    margin: 1rem 0;
+    z-index: 10;
+}
+.sound-dropup-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border-radius: 50%;
+    border: 2px solid #3373cc;
+    background: #4c97ff;
+    box-shadow: 0 2px 5px #0002;
+    cursor: pointer;
+    transition: background .15s, box-shadow .15s, transform .15s;
+}
+.sound-dropup-toggle::before {
+    content: "";
+    width: 29px;
+    height: 29px;
+    background: white;
+    mask: url("e291bffc965fa1ca8f828ccb2000829a.svg") center / contain no-repeat;
+    -webkit-mask: url("e291bffc965fa1ca8f828ccb2000829a.svg") center / contain no-repeat;
+}
+.sound-dropup-toggle:hover, .sound-dropup.is-open .sound-dropup-toggle {
+    background: #4280d7;
+    box-shadow: 0 0 0 4px #4c97ff33;
+}
+.sound-dropup-toggle:focus-visible {
+    outline: 3px solid #ffbf00;
+    outline-offset: 3px;
+}
+.sound-dropup > .icon-button_container_278u5 {
+    position: absolute;
+    display: none;
+    left: -10px;
+    bottom: 58px;
+    margin: 0;
+    width: 160px;
+    min-height: 44px;
+    padding: 10px 12px;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+    color: white;
+    background: #4c97ff;
+    border: 1px solid #3373cc;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px #0002;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+}
+.sound-dropup > .icon-button_container_278u5:first-child { bottom: 106px; }
+.sound-dropup.is-open > .icon-button_container_278u5 { display: flex; }
+.sound-dropup > .icon-button_container_278u5 > img {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+.sound-dropup > .icon-button_container_278u5 > div { margin: 0; }
+.sound-dropup > .icon-button_container_278u5:hover {
+    transform: none;
+    background: #3373cc;
+}
+
+.menu-bar_logo-wrapper_2DyAU {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.delta-label {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.delta-project-title { margin-left: 20px; width: 190px; min-width: 90px; padding: 7px 10px; border: 1px solid #ffffff55; border-radius: 5px; background: #ffffff22; color: white; font: bold 13px Arial; }
+.delta-project-title:focus { background: white; color: #575e75; outline: none; }
+.delta-share-button { margin-left: 12px; background: #ffab19; color: white; border: 1px solid #db8b08; border-radius: 5px; padding: 8px 18px; font-weight: bold; cursor: pointer; }
+.delta-upload-costume-button { position: absolute; top: 12px; right: 14px; z-index: 30; padding: 8px 12px; border: 1px solid #3373cc; border-radius: 6px; background: #4c97ff; color: white; font: 700 12px Arial, sans-serif; cursor: pointer; box-shadow: 0 2px 6px #0002; }
+.delta-upload-costume-button:hover { background: #4280d7; }
+.delta-upload-costume-button:focus-visible { outline: 3px solid #ffbf00; outline-offset: 2px; }
+.delta-toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); max-width: 75vw; z-index: 99999; padding: 12px 20px; border-radius: 8px; background: #36435a; color: white; box-shadow: 0 3px 12px #0003; font-size: 13px; }
+.delta-toast.error { background: #a13838; }
+.delta-share-dialog { width: min(460px, 92vw); border: 1px solid #d9d9d9; border-radius: 10px; padding: 25px; color: #575e75; font: 14px Arial; }
+.delta-share-dialog::backdrop { background: #14213788; }
+.delta-share-dialog h2 { margin-top: 0; }
+.delta-share-dialog label { display: block; font-weight: bold; margin: 15px 0; }
+.delta-share-dialog input, .delta-share-dialog textarea { display: block; box-sizing: border-box; width: 100%; border: 1px solid #ccc; border-radius: 5px; padding: 10px; margin-top: 6px; font: 14px Arial; resize: vertical; color: #575e75; }
+.delta-share-dialog p { font-size: 12px; line-height: 1.6; }
+.delta-share-dialog button { cursor: pointer; border: 0; border-radius: 5px; padding: 10px 15px; }
+.delta-share-dialog button:disabled { opacity: .5; cursor: default; }
+.delta-dialog-close { float: right; background: transparent; font-size: 22px; padding: 0 !important; }
+.delta-publish { background: #4c97ff; color: white; font-weight: bold; }
+.delta-share-result { margin-bottom: 15px; }
+.delta-share-result a { color: #4280d7; margin-right: 10px; }
+.delta-player .menu-bar_menu-bar_JcuHF, .delta-player .gui_editor-wrapper_2DYcj, .delta-player .gui_target-wrapper_36Gbz { display: none !important; }
+.delta-player .gui_stage-and-target-wrapper_69KBf { margin: 0; flex-grow: 1; align-items: center; }
+.delta-player .gui_body-wrapper_-N0sA { padding: 0; }
+.delta-player .gui_stage-menu-wrapper_W5Ler { align-self: stretch; }
+
+.delta-record-sound-choice {
+    position: absolute; display: none; left: -10px; bottom: 202px;
+    width: 180px; min-height: 44px; padding: 10px 12px;
+    color: white; background: #4c97ff; border: 1px solid #3373cc;
+    border-radius: 8px; box-shadow: 0 3px 12px #0002;
+    font: 600 12px "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-align: left; cursor: pointer;
+}
+.sound-dropup.is-open > .delta-record-sound-choice { display: block; }
+.delta-record-sound-choice:hover { background: #3373cc; }
+.delta-record-sound-choice:focus-visible { outline: 3px solid #ffbf00; outline-offset: 2px; }
+.delta-record-dialog {
+    width: min(430px, calc(100vw - 48px)); box-sizing: border-box;
+    border: 0; border-radius: 14px; padding: 24px;
+    color: #575e75; font: 14px "Helvetica Neue", Helvetica, Arial, sans-serif;
+    box-shadow: 0 12px 40px #18284444;
+}
+.delta-record-dialog::backdrop { background: #14213788; }
+.delta-record-dialog form { margin: 0; }
+.delta-record-dialog h2 { margin: 0 0 12px; font-size: 20px; }
+.delta-record-dialog p { min-height: 20px; line-height: 1.45; }
+.delta-record-close {
+    float: right; border: 0; background: transparent; color: #687386;
+    font-size: 25px; cursor: pointer;
+}
+.delta-record-preview { display: block; width: 100%; margin: 14px 0; }
+.delta-record-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.delta-record-actions button {
+    border: 0; border-radius: 6px; padding: 10px 14px;
+    background: #4c97ff; color: white; font-weight: 700; cursor: pointer;
+}
+.delta-record-actions button:hover:not(:disabled) { background: #3373cc; }
+.delta-record-actions button:disabled { opacity: .45; cursor: default; }
+.delta-record-actions .delta-record-stop { background: #e04f5f; }
